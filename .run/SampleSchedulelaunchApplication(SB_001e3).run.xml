@@ -1,0 +1,21 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SampleSchedulelaunchApplication(SB_001e3)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="sample-schedulelaunch" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.schedulelaunch.SampleSchedulelaunchApplication" />
+    <option name="VM_PARAMETERS" value="-Dexample.batch.schedule.target-id=SB_001e3" />
+    <extension name="coverage">
+      <pattern>
+        <option name="PATTERN" value="com.example.schedulelaunch.*" />
+        <option name="ENABLED" value="true" />
+      </pattern>
+    </extension>
+    <extension name="software.aws.toolkits.jetbrains.core.execution.JavaAwsConnectionExtension">
+      <option name="credential" />
+      <option name="region" />
+      <option name="useCurrentConnection" value="false" />
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
